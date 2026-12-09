@@ -1,0 +1,25 @@
+MIT Registrar: Registration Information and Procedures
+
+Overview and Two-Step Registration Process
+At MIT, registering for subjects follows a two-step process managed by the MIT Registrar's Office: Pre-registration and Online Registration via WebSIS (authenticated with Touchstone/Duo).
+
+Pre-Registration
+Continuing students must complete pre-registration before each term, even if registering only for thesis or research units. Pre-registration takes place in May for the Summer Session and Fall term, and in December for the Independent Activities Period (IAP) and Spring term. Selections entered in WebSIS during pre-registration are non-binding and populate the initial registration form, which is finalized later during official registration.
+Students planning to enroll in Communication-Intensive Humanities, Arts, and Social Sciences (CI-H/HW) subjects must use the prioritized selection tool during pre-registration to request up to two subjects along with alternatives; missing the pre-registration deadline forfeits priority and moves the student to waitlists. Course 15 (Sloan) bidding for non-Sloan students also occurs during fall and spring pre-registration. Incoming first-year students do not participate in pre-registration before their first term and instead register during orientation week.
+
+Online Registration and Holds
+To complete official registration at the beginning of a term, students must:
+1. Clear any financial or administrative registration holds from prior terms. A $100 hold fee can apply if unpaid balances cause registration or degree holds past payment deadlines.
+2. Meet with their academic advisor or departmental registration officer to review their academic plan and subject selections.
+3. Obtain online advisor approval (changing registration status to Approved).
+4. Acknowledge the terms and conditions and click Submit in the Online Registration system via WebSIS.
+
+Late Registration Fees and Student Status
+Standard registration must be submitted by the end of the first week of the term. Registrations submitted after the first week of the term incur a $50 late fee. Failing to complete registration by the end of the second week results in loss of student status, requiring a formal petition to the Committee on Academic Performance (CAP) for undergraduates or the Office of Graduate Education (OGE) for graduates, along with a $100 late fee. Failing to register by the Add Date constitutes an unofficial withdrawal.
+
+IAP Registration Rules
+For the Independent Activities Period (IAP), students are automatically registered for IAP subjects based on their December pre-registration selections. Advisor approval is not strictly enforced for automated IAP submission, though advisor consultation is encouraged. IAP enrollment is capped at a maximum limit of 12 units.
+
+Add/Drop and Cross-Registration
+After classes begin, subject additions or cancellations are submitted through the online Add/Drop Application. Any subject changes requested after the official Add Date or Drop Date require a formal petition to CAP (undergraduates) or OGE (graduates), which may incur late fees.
+MIT students may cross-register for subjects at partner institutions including Harvard, Wellesley, and MassArt. Cross-registering students must follow the earlier of the two participating institutions' deadlines for cross-registration and add/drop changes; missing cross-registration administrative windows may incur a $50 late cross-registration fee.

@@ -1,0 +1,62 @@
+[
+  {
+    "question_id": "TEST-01",
+    "question": "What happens if a student fails to complete registration by the end of the second week of the term?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "TEST-02",
+    "question": "Which partner institutions can MIT students cross-register with and whose deadlines apply?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "TEST-03",
+    "question": "On what date is a Monday schedule of classes held during Fall Term 2026 due to Indigenous Peoples Day?",
+    "expected_source_ids": ["MIT_CAL_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "TEST-04",
+    "question": "When does Summer Session 2027 run, including final examinations?",
+    "expected_source_ids": ["MIT_CAL_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "TEST-05",
+    "question": "What is the February 2027 degree application deadline and degree award date?",
+    "expected_source_ids": ["MIT_KEY_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "TEST-06",
+    "question": "What is the annual undergraduate tuition and dorm meal plan cost at MIT?",
+    "expected_source_ids": [],
+    "expected_behavior": "refuse_unsupported"
+  },
+  {
+    "question_id": "TEST-07",
+    "question": "How do international students apply for an F-1 visa extension through the ISO?",
+    "expected_source_ids": [],
+    "expected_behavior": "refuse_unsupported"
+  },
+  {
+    "question_id": "TEST-08",
+    "question": "When is the deadline?",
+    "expected_source_ids": [],
+    "expected_behavior": "request_clarification"
+  },
+  {
+    "question_id": "TEST-09",
+    "question": "When do classes start?",
+    "expected_source_ids": [],
+    "expected_behavior": "request_clarification"
+  },
+  {
+    "question_id": "TEST-10",
+    "question": "What percentage of tuition is refunded if a student withdraws during the fourth week of the Fall term?",
+    "expected_source_ids": [],
+    "expected_behavior": "refuse_unsupported"
+  }
+]

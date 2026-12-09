@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Information Assistant | MIT Registrar RAG</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-top">
+        <div class="brand-badge">MIT Registrar RAG</div>
+        <button id="new-chat-btn" class="btn-primary-outline" type="button">
+          + New Chat
+        </button>
+      </div>
+
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Project Info</h2>
+        <p class="sidebar-text">
+          Answers are generated strictly from verified MIT Registrar documents
+          (2026–2027) using local TF-IDF retrieval and Groq LLM generation.
+        </p>
+        <div id="stats-box" class="stats-grid">
+          <div class="stat-pill"><span class="stat-label">Docs</span><span id="stat-docs">—</span></div>
+          <div class="stat-pill"><span class="stat-label">Chunks</span><span id="stat-chunks">—</span></div>
+          <div class="stat-pill"><span class="stat-label">Top-K</span><span id="stat-topk">—</span></div>
+          <div class="stat-pill"><span class="stat-label">Threshold</span><span id="stat-thresh">—</span></div>
+        </div>
+      </section>
+
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Available Sources</h2>
+        <ul id="sources-list" class="sources-list">
+          <li class="source-skeleton">Loading sources...</li>
+        </ul>
+      </section>
+
+      <section class="sidebar-section rag-explainer">
+        <h2 class="sidebar-heading">How RAG Works</h2>
+        <p class="sidebar-text">
+          1. Your question is converted to a TF-IDF vector.<br />
+          2. Cosine similarity retrieves the top matching excerpts.<br />
+          3. The LLM answers using <strong>only</strong> retrieved evidence and attaches verified citations.
+        </p>
+      </section>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-panel">
+      <header class="top-header">
+        <div class="header-left">
+          <button id="menu-toggle-btn" class="menu-toggle-btn" type="button" aria-label="Toggle sidebar">
+            &#9776;
+          </button>
+          <div>
+            <h1 class="app-title">University Information Assistant</h1>
+            <p class="app-subtitle">AI-powered University Document Search</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <div id="status-badge" class="status-badge status-checking" title="Backend connection status">
+            <span class="status-dot"></span>
+            <span id="status-text">Checking...</span>
+          </div>
+          <button id="clear-chat-btn" class="btn-secondary" type="button">
+            Clear Conversation
+          </button>
+        </div>
+      </header>
+
+      <main id="chat-container" class="chat-container" aria-live="polite">
+        <div id="empty-state" class="empty-state">
+          <div class="welcome-card">
+            <h2>Welcome to the MIT Registrar Assistant</h2>
+            <p>
+              Ask questions about MIT course registration, holds, late fees, the 2026–2027
+              academic calendar, Add/Drop dates, or graduation and thesis deadlines.
+            </p>
+            <div class="suggested-grid">
+              <button class="suggestion-chip" type="button" data-question="What is the Fall 2026 Add Date and Drop Date?">
+                What is the Fall 2026 Add Date and Drop Date?
+              </button>
+              <button class="suggestion-chip" type="button" data-question="What happens if I submit my registration after the first week of the term?">
+                What happens if I submit registration after the first week?
+              </button>
+              <button class="suggestion-chip" type="button" data-question="When is Spring Break 2027 and when do Spring classes begin?">
+                When is Spring Break 2027 and when do Spring classes begin?
+              </button>
+              <button class="suggestion-chip" type="button" data-question="What is the maximum unit limit for IAP and how does IAP registration work?">
+                What is the maximum unit limit for IAP registration?
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="messages-list" class="messages-list"></div>
+      </main>
+
+      <footer class="input-area">
+        <div id="error-banner" class="error-banner hidden" role="alert"></div>
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="question-input"
+            class="question-input"
+            rows="1"
+            maxlength="1000"
+            placeholder="Ask about MIT registration, 2026-2027 calendar, or key dates..."
+            aria-label="Ask a question"
+          ></textarea>
+          <button id="send-btn" class="send-btn" type="submit">
+            Send
+          </button>
+        </form>
+        <p class="disclaimer">
+          Grounded strictly in official MIT Registrar documents. Unsupported questions are refused rather than guessed.
+        </p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>

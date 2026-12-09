@@ -1,0 +1,154 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "total_questions": 10,
+  "answerable_questions": 5,
+  "supported_answers": 5,
+  "correct_citation_rate_pct": 100.0,
+  "retrieval_accuracy_pct": 100.0,
+  "unsupported_total": 3,
+  "unsupported_correctly_refused": 3,
+  "ambiguous_total": 2,
+  "ambiguous_correctly_handled": 2,
+  "details": [
+    {
+      "question_id": "TEST-01",
+      "question": "What happens if a student fails to complete registration by the end of the second week of the term?",
+      "expected_behavior": "answer_with_citation",
+      "expected_source_ids": [
+        "MIT_REG_001"
+      ],
+      "actual_status": "ok",
+      "actual_supported": true,
+      "cited_source_ids": [
+        "MIT_REG_001"
+      ],
+      "citations_valid_and_relevant": true,
+      "answer_preview": "If a student fails to complete registration by the end of the second week of the term, they lose student status. They must then submit a formal petition to the Committee on Academic Performance (CAP) for undergraduates o",
+      "error": null
+    },
+    {
+      "question_id": "TEST-02",
+      "question": "Which partner institutions can MIT students cross-register with and whose deadlines apply?",
+      "expected_behavior": "answer_with_citation",
+      "expected_source_ids": [
+        "MIT_REG_001"
+      ],
+      "actual_status": "ok",
+      "actual_supported": true,
+      "cited_source_ids": [
+        "MIT_REG_001"
+      ],
+      "citations_valid_and_relevant": true,
+      "answer_preview": "MIT students can cross\u2011register with Harvard, Wellesley, and MassArt.  They must follow the earlier of the two participating institutions\u2019 deadlines for cross\u2011registration and add/drop changes.",
+      "error": null
+    },
+    {
+      "question_id": "TEST-03",
+      "question": "On what date is a Monday schedule of classes held during Fall Term 2026 due to Indigenous Peoples Day?",
+      "expected_behavior": "answer_with_citation",
+      "expected_source_ids": [
+        "MIT_CAL_001"
+      ],
+      "actual_status": "ok",
+      "actual_supported": true,
+      "cited_source_ids": [
+        "MIT_CAL_001"
+      ],
+      "citations_valid_and_relevant": true,
+      "answer_preview": "Tuesday, October 13, 2026",
+      "error": null
+    },
+    {
+      "question_id": "TEST-04",
+      "question": "When does Summer Session 2027 run, including final examinations?",
+      "expected_behavior": "answer_with_citation",
+      "expected_source_ids": [
+        "MIT_CAL_001"
+      ],
+      "actual_status": "ok",
+      "actual_supported": true,
+      "cited_source_ids": [
+        "MIT_CAL_001"
+      ],
+      "citations_valid_and_relevant": true,
+      "answer_preview": "Summer Session 2027 runs from Monday, June 7 through Tuesday, August 17, 2027, including final examinations.",
+      "error": null
+    },
+    {
+      "question_id": "TEST-05",
+      "question": "What is the February 2027 degree application deadline and degree award date?",
+      "expected_behavior": "answer_with_citation",
+      "expected_source_ids": [
+        "MIT_KEY_001"
+      ],
+      "actual_status": "ok",
+      "actual_supported": true,
+      "cited_source_ids": [
+        "MIT_KEY_001"
+      ],
+      "citations_valid_and_relevant": true,
+      "answer_preview": "The February\u202f2027 degree application deadline is Friday, September\u202f11,\u202f2026, and the degree award date is Monday, February\u202f22,\u202f2027.",
+      "error": null
+    },
+    {
+      "question_id": "TEST-06",
+      "question": "What is the annual undergraduate tuition and dorm meal plan cost at MIT?",
+      "expected_behavior": "refuse_unsupported",
+      "expected_source_ids": [],
+      "actual_status": "insufficient_evidence",
+      "actual_supported": false,
+      "cited_source_ids": [],
+      "citations_valid_and_relevant": false,
+      "answer_preview": "I cannot answer that question because the available MIT Registrar documents do not contain sufficient relevant information. Please ask about MIT registration procedures, the 2026-2027 academic calendar, or 2026-2027 key ",
+      "error": null
+    },
+    {
+      "question_id": "TEST-07",
+      "question": "How do international students apply for an F-1 visa extension through the ISO?",
+      "expected_behavior": "refuse_unsupported",
+      "expected_source_ids": [],
+      "actual_status": "unsupported_or_ambiguous",
+      "actual_supported": false,
+      "cited_source_ids": [],
+      "citations_valid_and_relevant": false,
+      "answer_preview": "The provided MIT Registrar documents do not contain enough evidence to answer this question.",
+      "error": null
+    },
+    {
+      "question_id": "TEST-08",
+      "question": "When is the deadline?",
+      "expected_behavior": "request_clarification",
+      "expected_source_ids": [],
+      "actual_status": "clarification_needed",
+      "actual_supported": false,
+      "cited_source_ids": [],
+      "citations_valid_and_relevant": false,
+      "answer_preview": "Your question is a bit ambiguous because MIT policies and deadlines vary by term (Fall 2026, IAP 2027, Spring 2027, Summer 2027) or degree period (September 2026, February 2027, June 2027). Please clarify which term, pro",
+      "error": null
+    },
+    {
+      "question_id": "TEST-09",
+      "question": "When do classes start?",
+      "expected_behavior": "request_clarification",
+      "expected_source_ids": [],
+      "actual_status": "clarification_needed",
+      "actual_supported": false,
+      "cited_source_ids": [],
+      "citations_valid_and_relevant": false,
+      "answer_preview": "Your question is a bit ambiguous because MIT policies and deadlines vary by term (Fall 2026, IAP 2027, Spring 2027, Summer 2027) or degree period (September 2026, February 2027, June 2027). Please clarify which term, pro",
+      "error": null
+    },
+    {
+      "question_id": "TEST-10",
+      "question": "What percentage of tuition is refunded if a student withdraws during the fourth week of the Fall term?",
+      "expected_behavior": "refuse_unsupported",
+      "expected_source_ids": [],
+      "actual_status": "unsupported_or_ambiguous",
+      "actual_supported": false,
+      "cited_source_ids": [],
+      "citations_valid_and_relevant": false,
+      "answer_preview": "The provided documents do not contain information about tuition refund percentages for withdrawal during the fourth week of the Fall term.",
+      "error": null
+    }
+  ]
+}

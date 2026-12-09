@@ -1,0 +1,62 @@
+[
+  {
+    "question_id": "DEV-01",
+    "question": "What are the two steps of the MIT registration process?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-02",
+    "question": "When does pre-registration take place for Fall and Spring terms?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-03",
+    "question": "What late fee applies if standard online registration is submitted after the first week of the term?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-04",
+    "question": "What is the maximum unit limit for Independent Activities Period (IAP)?",
+    "expected_source_ids": ["MIT_REG_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-05",
+    "question": "When is Fall Term 2026 Registration Day and the First Day of Classes?",
+    "expected_source_ids": ["MIT_CAL_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-06",
+    "question": "What are the dates for Fall 2026 final examinations and Thanksgiving Holiday?",
+    "expected_source_ids": ["MIT_CAL_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-07",
+    "question": "When is Spring Break 2027 and when do Spring 2027 classes begin?",
+    "expected_source_ids": ["MIT_CAL_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-08",
+    "question": "What is the Fall 2026 Add Date and Fall 2026 Drop Date?",
+    "expected_source_ids": ["MIT_KEY_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-09",
+    "question": "When are theses due for June 2027 doctoral degrees versus non-doctoral degrees?",
+    "expected_source_ids": ["MIT_KEY_001"],
+    "expected_behavior": "answer_with_citation"
+  },
+  {
+    "question_id": "DEV-10",
+    "question": "How do students make subject changes after the official Add Date or Drop Date, and when are the Spring 2027 Add and Drop Dates?",
+    "expected_source_ids": ["MIT_REG_001", "MIT_KEY_001"],
+    "expected_behavior": "answer_with_citation"
+  }
+]

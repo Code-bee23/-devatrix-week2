@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "source_id": "MIT_REG_001",
+      "title": "MIT Registrar - Registration Information",
+      "url": "https://registrar.mit.edu/registration-academics/registration-info",
+      "section": "Registration Process, Pre-Registration, Holds, Add/Drop, and Cross-Registration",
+      "filename": "registration.txt",
+      "accessed_date": "2026-12-09"
+    },
+    {
+      "source_id": "MIT_CAL_001",
+      "title": "MIT Registrar - Academic Calendar (2026-2027)",
+      "url": "https://registrar.mit.edu/calendar",
+      "section": "2026-2027 Fall, IAP, Spring, and Summer Term Schedule",
+      "filename": "academic_calendar.txt",
+      "accessed_date": "2026-12-09"
+    },
+    {
+      "source_id": "MIT_KEY_001",
+      "title": "MIT Registrar - Current Key Dates (2026-2027)",
+      "url": "https://registrar.mit.edu/calendar/key-dates",
+      "section": "Add/Drop Deadlines, Degree Application, and Thesis Milestones",
+      "filename": "key_dates.txt",
+      "accessed_date": "2026-12-09"
+    }
+  ]
+}
